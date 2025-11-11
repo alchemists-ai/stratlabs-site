@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Stratlabs Ventures. Join as a fractional CXO or get help for your startup.">
+    <title>Contact - Stratlabs Ventures</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="index.html">
+                    <div class="logo">S</div>
+                    <span class="brand-name">Stratlabs</span>
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="network.html">Our Network</a></li>
+                <li><a href="how-it-works.html">How It Works</a></li>
+                <li><a href="insights.html">Insights</a></li>
+                <li><a href="contact.html" class="nav-cta active">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Let's Connect</h1>
+            <p>Whether you're a startup looking for fractional CXO leadership or an executive wanting to join our network, we'd love to hear from you.</p>
+        </div>
+    </section>
+
+    <!-- Contact Options -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-tabs">
+                <button class="tab-button active" data-tab="startup">Startup Enquiry</button>
+                <button class="tab-button" data-tab="cxo">Join as CXO</button>
+                <button class="tab-button" data-tab="general">General Inquiry</button>
+            </div>
+
+            <!-- Startup Enquiry Form -->
+            <div class="tab-content active" id="startup-tab">
+                <div class="form-container">
+                    <h2>Startup Enquiry</h2>
+                    <p>Tell us about your startup and how we can help.</p>
+                    <form id="startup-enquiry-form" class="contact-form">
+                        <div class="form-group">
+                            <label for="startup-name">Startup Name *</label>
+                            <input type="text" id="startup-name" name="startup-name" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="founder-name">Founder Name *</label>
+                                <input type="text" id="founder-name" name="founder-name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="founder-email">Email *</label>
+                                <input type="email" id="founder-email" name="founder-email" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="startup-stage">Stage *</label>
+                                <select id="startup-stage" name="startup-stage" required>
+                                    <option value="">Select stage</option>
+                                    <option value="pre-seed">Pre-seed</option>
+                                    <option value="seed">Seed</option>
+                                    <option value="series-a">Series A</option>
+                                    <option value="series-b">Series B+</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="startup-funding">Funding Status</label>
+                                <select id="startup-funding" name="startup-funding">
+                                    <option value="">Select status</option>
+                                    <option value="bootstrapped">Bootstrapped</option>
+                                    <option value="funded">Funded</option>
+                                    <option value="raising">Currently Raising</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="startup-challenge">What's your biggest challenge? *</label>
+                            <select id="startup-challenge" name="startup-challenge" required>
+                                <option value="">Select challenge</option>
+                                <option value="gtm">GTM / Go-to-Market</option>
+                                <option value="sales">Sales & Revenue</option>
+                                <option value="fundraising">Fundraising</option>
+                                <option value="product">Product Strategy</option>
+                                <option value="tech">Tech Leadership</option>
+                                <option value="ops">Operations</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="startup-message">Tell us more about your startup and needs *</label>
+                            <textarea id="startup-message" name="startup-message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-large">Submit Enquiry</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Join as CXO Form -->
+            <div class="tab-content" id="cxo-tab">
+                <div class="form-container">
+                    <h2>Join as a Fractional CXO</h2>
+                    <p>We're always looking for experienced executives to join our network.</p>
+                    <form id="join-cxo-form" class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="cxo-name">Full Name *</label>
+                                <input type="text" id="cxo-name" name="cxo-name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="cxo-email">Email *</label>
+                                <input type="email" id="cxo-email" name="cxo-email" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="cxo-role">CXO Role *</label>
+                                <select id="cxo-role" name="cxo-role" required>
+                                    <option value="">Select role</option>
+                                    <option value="cto">CTO / CPTO</option>
+                                    <option value="cpo">CPO</option>
+                                    <option value="cfo">CFO</option>
+                                    <option value="cmo">CMO</option>
+                                    <option value="cro">CRO</option>
+                                    <option value="cbo">CBO</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="cxo-experience">Years of Experience *</label>
+                                <input type="number" id="cxo-experience" name="cxo-experience" min="10" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="cxo-background">Background / Previous Companies *</label>
+                            <textarea id="cxo-background" name="cxo-background" rows="3" required placeholder="e.g., Ex-Amazon, Ex-Intuit, 15 years in FinTech..."></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="cxo-expertise">Areas of Expertise *</label>
+                            <textarea id="cxo-expertise" name="cxo-expertise" rows="3" required placeholder="e.g., GTM strategy, Product-market fit, Fundraising..."></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="cxo-linkedin">LinkedIn Profile</label>
+                            <input type="url" id="cxo-linkedin" name="cxo-linkedin" placeholder="https://linkedin.com/in/...">
+                        </div>
+                        <div class="form-group">
+                            <label for="cxo-message">Why do you want to join Stratlabs? *</label>
+                            <textarea id="cxo-message" name="cxo-message" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-large">Submit Application</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- General Inquiry -->
+            <div class="tab-content" id="general-tab">
+                <div class="form-container">
+                    <h2>General Inquiry</h2>
+                    <p>Have a question or want to learn more? Get in touch.</p>
+                    <form id="general-form" class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="general-name">Name *</label>
+                                <input type="text" id="general-name" name="general-name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="general-email">Email *</label>
+                                <input type="email" id="general-email" name="general-email" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="general-subject">Subject *</label>
+                            <input type="text" id="general-subject" name="general-subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="general-message">Message *</label>
+                            <textarea id="general-message" name="general-message" rows="6" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-large">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Calendar Booking -->
+    <section class="calendar-section">
+        <div class="container">
+            <div class="calendar-box">
+                <h2>Schedule a Discovery Call</h2>
+                <p>Book a 30-minute call to discuss how Stratlabs can help your startup.</p>
+                <a href="https://calendly.com/stratlabs" target="_blank" rel="noopener" class="btn btn-primary btn-large">Book a Call</a>
+                <p class="calendar-note">Or email us at <a href="mailto:hello@stratlabs.in">hello@stratlabs.in</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Links -->
+    <section class="social-section">
+        <div class="container">
+            <div class="social-links">
+                <a href="https://linkedin.com/company/stratlabs" target="_blank" rel="noopener" class="social-link">
+                    <span>LinkedIn</span>
+                </a>
+                <a href="https://medium.com/@stratlabs" target="_blank" rel="noopener" class="social-link">
+                    <span>Medium</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">S</div>
+                    <p class="footer-tagline">The Co-Founder You Don't Have on Your Team.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="network.html">Our Network</a></li>
+                            <li><a href="how-it-works.html">How It Works</a></li>
+                            <li><a href="insights.html">Insights</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Connect</h4>
+                        <ul>
+                            <li><a href="contact.html">Contact</a></li>
+                            <li><a href="https://linkedin.com/company/stratlabs" target="_blank" rel="noopener">LinkedIn</a></li>
+                            <li><a href="https://medium.com/@stratlabs" target="_blank" rel="noopener">Medium</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Join Us</h4>
+                        <ul>
+                            <li><a href="contact.html#join-cxo">Join as CXO</a></li>
+                            <li><a href="contact.html#startup-enquiry">Startup Enquiry</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Stratlabs Ventures. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
